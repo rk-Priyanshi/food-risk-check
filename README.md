@@ -31,20 +31,6 @@ A personalized food-label assessment platform that turns complex ingredient list
 
 ---
 
-## 🧭 Explore the Project
-
-| Section | Explore |
-|---|---|
-| 🌱 Purpose | [The Problem](#-the-problem) · [Our Solution](#-our-solution) |
-| ✨ Experience | [Key Features](#-key-features) · [Workflow](#-how-it-works) · [Preview](#-application-preview) |
-| 🛠️ Engineering | [Technology Stack](#-technology-stack) · [Architecture](#-project-architecture) |
-| 🚀 Development | [Getting Started](#-getting-started) · [Testing](#-testing-and-evaluation) |
-| 🗺️ Direction | [Roadmap](#-development-roadmap) · [Future Vision](#-future-vision) |
-| 🛡️ Responsibility | [Limitations and Responsible Use](#-limitations-and-responsible-use) |
-| 🤝 Community | [Contributors](#-contributors) |
-
----
-
 ## 🌱 The Problem
 
 Food labels contain valuable information, but understanding them can take time and careful attention.
