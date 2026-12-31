@@ -1,0 +1,10 @@
+[
+  {
+    "id": "synthetic-example",
+    "extractedText": "Ingredients: rice, milk powder, sesame seeds.",
+    "expectedIngredients": ["rice", "milk", "sesame"],
+    "expectedAllergens": ["milk", "sesame"],
+    "ocrMs": null
+  }
+]
+

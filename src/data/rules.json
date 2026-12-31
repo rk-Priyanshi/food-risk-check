@@ -1,0 +1,50 @@
+[
+  {
+    "category": "additive",
+    "trigger": "benzoate",
+    "tag": "ascorbic",
+    "level": "MODERATE",
+    "reason": "Benzoate and vitamin C can form small amounts of benzene in some beverages, especially with heat and light.",
+    "source": "https://www.fda.gov/food/environmental-contaminants-food/questions-and-answers-occurrence-benzene-soft-drinks-and-other-beverages"
+  },
+  {
+    "category": "drug_food",
+    "trigger": "statin",
+    "tag": "grapefruit",
+    "level": "HIGH",
+    "reason": "Grapefruit can raise the level of some statins. Ask your pharmacist about yours.",
+    "source": "https://www.fda.gov/consumers/consumer-updates/grapefruit-juice-and-some-drugs-dont-mix"
+  },
+  {
+    "category": "drug_food",
+    "trigger": "warfarin",
+    "tag": "vitamin_k",
+    "level": "MODERATE",
+    "reason": "Vitamin K affects warfarin. Keep intake consistent and ask your doctor.",
+    "source": "https://ods.od.nih.gov/factsheets/VitaminK-HealthProfessional/"
+  },
+  {
+    "category": "drug_food",
+    "trigger": "maoi",
+    "tag": "tyramine",
+    "level": "HIGH",
+    "reason": "Tyramine-rich foods can be dangerous with MAOI medicines.",
+    "source": "https://www.medlineplus.gov/druginfo/meds/a682088.html"
+  },
+  {
+    "category": "condition",
+    "trigger": "diabetes",
+    "tag": "sugar",
+    "level": "MODERATE",
+    "reason": "Added sugar source: check total carbohydrate and added sugars per serving on the nutrition panel.",
+    "source": "https://diabetes.org/food-nutrition/reading-food-labels/making-sense-food-labels"
+  },
+  {
+    "category": "condition",
+    "trigger": "hypertension",
+    "tag": "sodium",
+    "level": "MODERATE",
+    "reason": "Sodium source: check sodium per serving on the nutrition panel.",
+    "source": "https://www.heart.org/en/health-topics/high-blood-pressure/changes-you-can-make-to-manage-high-blood-pressure/managing-high-blood-pressure-medications"
+  }
+]

@@ -1,0 +1,498 @@
+[
+  {
+    "name": "soy lecithin",
+    "aliases": "soya lecithin",
+    "allergens": "soy",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "curd",
+    "aliases": "dahi|yogurt|yoghurt",
+    "allergens": "milk",
+    "possible_allergens": "",
+    "tags": "lactose",
+    "diet": "animal"
+  },
+  {
+    "name": "wheat",
+    "aliases": "wheat flour|refined wheat flour|maida|whole wheat flour|atta|semolina|suji|rava",
+    "allergens": "wheat|gluten",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "barley",
+    "aliases": "barley malt|malt extract|malted barley",
+    "allergens": "gluten",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "rye",
+    "aliases": "rye flour",
+    "allergens": "gluten",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "oats",
+    "aliases": "oat|rolled oats|oat flour",
+    "allergens": "",
+    "possible_allergens": "gluten",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "milk",
+    "aliases": "milk solids|skimmed milk powder|milk powder|whole milk powder|cow milk|khoya|mawa",
+    "allergens": "milk",
+    "possible_allergens": "",
+    "tags": "lactose",
+    "diet": "animal"
+  },
+  {
+    "name": "whey",
+    "aliases": "whey powder|whey protein",
+    "allergens": "milk",
+    "possible_allergens": "",
+    "tags": "lactose",
+    "diet": "animal"
+  },
+  {
+    "name": "casein",
+    "aliases": "sodium caseinate|caseinate",
+    "allergens": "milk",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": "animal"
+  },
+  {
+    "name": "butter",
+    "aliases": "milk fat",
+    "allergens": "milk",
+    "possible_allergens": "",
+    "tags": "lactose",
+    "diet": "animal"
+  },
+  {
+    "name": "ghee",
+    "aliases": "clarified butter",
+    "allergens": "milk",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": "animal"
+  },
+  {
+    "name": "cheese",
+    "aliases": "cheese powder",
+    "allergens": "milk",
+    "possible_allergens": "",
+    "tags": "lactose|sodium",
+    "diet": "animal"
+  },
+  {
+    "name": "aged cheese",
+    "aliases": "parmesan|aged cheddar",
+    "allergens": "milk",
+    "possible_allergens": "",
+    "tags": "tyramine|sodium",
+    "diet": "animal"
+  },
+  {
+    "name": "paneer",
+    "aliases": "cottage cheese",
+    "allergens": "milk",
+    "possible_allergens": "",
+    "tags": "lactose",
+    "diet": "animal"
+  },
+  {
+    "name": "egg",
+    "aliases": "egg white|egg yolk|egg powder|albumen",
+    "allergens": "egg",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": "nonveg"
+  },
+  {
+    "name": "fish",
+    "aliases": "fish sauce|anchovy|tuna|fish oil",
+    "allergens": "fish",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": "nonveg"
+  },
+  {
+    "name": "shrimp",
+    "aliases": "prawn|crab|lobster|shrimp paste|crustacean",
+    "allergens": "crustacean",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": "nonveg"
+  },
+  {
+    "name": "peanut",
+    "aliases": "groundnut|peanut butter|peanut oil",
+    "allergens": "peanut",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "almond",
+    "aliases": "badam|almond milk",
+    "allergens": "tree_nut",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "cashew",
+    "aliases": "cashew nut|kaju",
+    "allergens": "tree_nut",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "walnut",
+    "aliases": "",
+    "allergens": "tree_nut",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "pistachio",
+    "aliases": "pista",
+    "allergens": "tree_nut",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "tree nuts",
+    "aliases": "nuts|nut|mixed nuts|tree nut",
+    "allergens": "tree_nut",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "soy",
+    "aliases": "soya|soybean|soya bean|soy protein|soya flour",
+    "allergens": "soy",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "soy sauce",
+    "aliases": "soya sauce",
+    "allergens": "soy",
+    "possible_allergens": "gluten",
+    "tags": "tyramine|sodium",
+    "diet": ""
+  },
+  {
+    "name": "lecithin",
+    "aliases": "ins 322",
+    "allergens": "",
+    "possible_allergens": "soy|egg",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "gluten",
+    "aliases": "wheat gluten",
+    "allergens": "gluten",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "sulphite",
+    "aliases": "sulfite|sodium metabisulphite|potassium metabisulphite|ins 220|ins 221|ins 223|ins 224",
+    "allergens": "sulphite",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "sugar",
+    "aliases": "cane sugar|invert syrup|invert sugar|glucose syrup|liquid glucose|dextrose|jaggery|high fructose corn syrup",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "sugar",
+    "diet": ""
+  },
+  {
+    "name": "honey",
+    "aliases": "",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "sugar",
+    "diet": "animal"
+  },
+  {
+    "name": "salt",
+    "aliases": "iodised salt|iodized salt|edible common salt",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "sodium",
+    "diet": ""
+  },
+  {
+    "name": "monosodium glutamate",
+    "aliases": "msg|ins 621",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "sodium",
+    "diet": ""
+  },
+  {
+    "name": "sodium benzoate",
+    "aliases": "ins 211",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "benzoate",
+    "diet": ""
+  },
+  {
+    "name": "potassium benzoate",
+    "aliases": "ins 212",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "benzoate",
+    "diet": ""
+  },
+  {
+    "name": "ascorbic acid",
+    "aliases": "vitamin c|ins 300",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "ascorbic",
+    "diet": ""
+  },
+  {
+    "name": "gelatin",
+    "aliases": "gelatine",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": "nonveg"
+  },
+  {
+    "name": "carmine",
+    "aliases": "cochineal|ins 120",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": "nonveg"
+  },
+  {
+    "name": "mono and diglycerides of fatty acids",
+    "aliases": "ins 471|mono and diglycerides",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": "maybe_animal"
+  },
+  {
+    "name": "grapefruit",
+    "aliases": "grapefruit juice",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "grapefruit",
+    "diet": ""
+  },
+  {
+    "name": "spinach",
+    "aliases": "palak",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "vitamin_k",
+    "diet": ""
+  },
+  {
+    "name": "cocoa",
+    "aliases": "cocoa solids|cocoa powder|cocoa mass",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "cocoa butter",
+    "aliases": "",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "coconut milk",
+    "aliases": "coconut cream",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "coconut",
+    "aliases": "desiccated coconut",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "palm oil",
+    "aliases": "refined palm oil|palmolein",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "vegetable oil",
+    "aliases": "edible vegetable oil|edible vegetable fat|sunflower oil",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "rice",
+    "aliases": "rice flour",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "corn",
+    "aliases": "maize|corn flour|maize flour|corn starch|starch",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "potato",
+    "aliases": "potato flakes|potato starch",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "water",
+    "aliases": "",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "citric acid",
+    "aliases": "ins 330",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "baking soda",
+    "aliases": "sodium bicarbonate|ins 500",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "sodium",
+    "diet": ""
+  },
+  {
+    "name": "spices",
+    "aliases": "spice|mixed spices|condiments",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "sesame",
+    "aliases": "til|gingelly|sesame seeds|sesame oil|tahini|till",
+    "allergens": "sesame",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "mustard",
+    "aliases": "sarson|rai|mustard seeds|mustard oil|mustard flour",
+    "allergens": "mustard",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "chickpea",
+    "aliases": "chickpeas|chana|gram|besan|gram flour|chickpea flour",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "lentil",
+    "aliases": "lentils|dal|dhal|masoor|moong|mung bean|urad dal|toor dal",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "kidney bean",
+    "aliases": "rajma|kidney beans",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "fenugreek",
+    "aliases": "methi|fenugreek seeds",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "rice bran oil",
+    "aliases": "ricebran oil",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "",
+    "diet": ""
+  },
+  {
+    "name": "buttermilk",
+    "aliases": "chaas|chhach",
+    "allergens": "milk",
+    "possible_allergens": "",
+    "tags": "lactose",
+    "diet": "animal"
+  },
+  {
+    "name": "kale",
+    "aliases": "",
+    "allergens": "",
+    "possible_allergens": "",
+    "tags": "vitamin_k",
+    "diet": ""
+  }
+]
