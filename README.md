@@ -6,6 +6,8 @@
 
 A personalized food-label assessment platform that turns complex ingredient lists into clear, actionable insights based on your allergies, dietary preferences, and health-related considerations.
 
+Live application: https://rk-priyanshi.github.io/food-risk-check/ 
+
 <br />
 
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=20232A)
