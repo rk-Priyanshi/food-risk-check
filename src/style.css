@@ -11,3 +11,23 @@ h1,h2,h3,p{overflow-wrap:anywhere}h1,h2,h3{color:#204632;letter-spacing:-.035em;
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;scroll-behavior:auto!important}}
 
 .verdict.UNREADABLE { background: #eceff1; color: #37474f; }
+/* Assessment screen */
+.verdict { padding: 28px; border-left: 10px solid currentColor; }
+.verdict h2 { color: inherit; font-size: clamp(30px, 6vw, 46px); }
+.counts { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+.counts li { background: #fff; border-radius: 999px; padding: 6px 14px; }
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; align-items: start; }
+.cards .card { margin: 0; padding: 16px; background: #fff; border: 1px solid #dce8dd; border-top: 6px solid #9bb5a4; border-radius: 14px; }
+.cards .card.confirmed { border-top-color: #b3362b; }
+.cards .card.possible { border-top-color: #d99100; }
+.cards .card.not-assessed { border-top-color: #78909c; }
+.card h4 { margin: 0; font-size: 18px; }
+.card .state { margin: 4px 0; font-weight: 600; }
+.finding { border-top: 1px solid #e6eee6; margin-top: 10px; }
+.chips-list { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+.chips-list li { padding: 6px 12px; border-radius: 999px; border: 1px solid #cddccf; background: #fff; overflow-wrap: anywhere; }
+.chips-list .high { background: #fde4e1; border-color: #b3362b; }
+.chips-list .maybe { background: #fff1cc; border-color: #d99100; }
+.chips-list .unread { border: 1px dashed #78909c; background: #eceff1; }
+.numbers { display: flex; flex-wrap: wrap; gap: 24px; }
+.numbers strong { display: block; font-size: 24px; }

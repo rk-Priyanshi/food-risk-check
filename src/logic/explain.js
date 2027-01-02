@@ -52,5 +52,5 @@ export function explain(report, profile, kb) {
     const status = hits.some(f => f.certainty === 'confirmed') ? 'confirmed' : hits.length ? 'possible' : gaps ? 'not assessed' : 'none found'
     return { name, status }
   })
-  return { ...report, findings, checks, coverage }
+  return { name, status, findings: hits }
 }
