@@ -113,7 +113,7 @@
   },
   {
     "name": "egg",
-    "aliases": "egg white|egg yolk|egg powder|albumen",
+    "aliases": "egg white|egg yolk|yolk|egg powder|albumen",
     "allergens": "egg",
     "possible_allergens": "",
     "tags": "",
@@ -195,7 +195,7 @@
     "name": "soy sauce",
     "aliases": "soya sauce",
     "allergens": "soy",
-    "possible_allergens": "gluten",
+    "possible_allergens": "wheat|gluten",
     "tags": "tyramine|sodium",
     "diet": ""
   },
@@ -494,5 +494,20 @@
     "possible_allergens": "",
     "tags": "vitamin_k",
     "diet": ""
-  }
+  },
+  {
+    "name": "vinegar",
+    "aliases": "white vinegar", 
+    "allergens": "", 
+    "possible_allergens": "", 
+    "tags": "", 
+    "diet": ""
+  },
+  {"name": "guar gum", "aliases": "ins 412", "allergens": "", "possible_allergens": "", "tags": "", "diet": ""},
+  {"name": "titanium dioxide", "aliases": "ins 171", "allergens": "", "possible_allergens": "", "tags": "", "diet": ""},
+  {"name": "riboflavin", "aliases": "ins 101", "allergens": "", "possible_allergens": "", "tags": "", "diet": ""},
+  {"name": "lactic acid", "aliases": "ins 270", "allergens": "", "possible_allergens": "", "tags": "", "diet": ""},
+  {"name": "tbhq", "aliases": "ins 319|tertiary butylhydroquinone", "allergens": "", "possible_allergens": "", "tags": "", "diet": ""},
+  {"name": "acetylated distarch adipate", "aliases": "ins 1422", "allergens": "", "possible_allergens": "", "tags": "", "diet": ""},
+  {"name": "herb extract", "aliases": "herbs", "allergens": "", "possible_allergens": "", "tags": "", "diet": ""}
 ]

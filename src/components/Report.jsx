@@ -14,6 +14,7 @@ export default function Report({ report, profile }) {
   return <div className="report" aria-live="polite">
     <div className={'verdict ' + report.level}><span className="eyebrow">ASSESSMENT RESULT</span><h2>{title}</h2><p>{description}</p></div>
     {!report.listFound && report.level !== 'UNREADABLE' && <p role="alert">The ingredient list was not read. These warnings come from allergen statements only; other risks were not checked.</p>}
+    {profile.diet !== 'none' && !!report.unknown.length && <p role="alert">Your {profile.diet} diet is not confirmed: {report.unknown.length} item(s) on this label could not be checked.</p>}
     {groups.map(([name, items]) => <section className="finding-group" key={name}><h3>{name}</h3>
       {items.map(f => <article key={f.ingredient + f.reason}><span className={'badge ' + f.level}>{f.level === 'HIGH' ? 'High' : 'Possible'}</span>
         <strong>{f.ingredient}</strong><p>{f.reason}</p><small>Source: {f.source.startsWith("https://") ? <a href={f.source} target="_blank" rel="noreferrer">Reference</a> : f.source}</small></article>)}

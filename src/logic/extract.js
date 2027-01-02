@@ -1,6 +1,6 @@
 // Owner: A. Raw label text -> { ingredients, contains, mayContain }
 const END = String.raw`(?=nutrition(?:al)?\s*(?:info|facts|values?|:)|allergen|may contain|\bcontains\s*:|storage|store in|manufactured|marketed|best before|mfg|net (?:wt|weight|quantity)|serving size|servings per|amount per serving|distributed by|calories\s*\d|% daily|fssai|$)`
-const CLASSES = '(?:emulsifiers?|preservatives?|colou?rs?|stabili[sz]ers?|antioxidants?|acidity regulators?|raising agents?|thickeners?|flavou?r enhancers?|humectants?|sweeteners?|anticaking agents?)'
+const CLASSES = '(?:emulsifiers?|preservatives?|colou?rs?|stabili[sz]ers?|antioxidants?|acidity regulators?|raising agents?|thickeners?|flavou?r enhancers?|humectants?|sweeteners?|anticaking agents?|food acids?)'
 
 function eNumbers(text) {
   text = text.replace(/\b(?:ins|e)[\s-]?(\d{3,4}[a-z]?)\b/g, 'ins $1')
