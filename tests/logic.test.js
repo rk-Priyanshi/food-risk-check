@@ -17,7 +17,7 @@ test('risk levels', () => {
   expect(level('Ingredients: sugar, whey powder', { allergens: ['milk'] })).toBe('HIGH')
   expect(level('Ingredients: rice. May contain nuts.', { allergens: ['nut'] })).toBe('MODERATE')
   expect(level('Ingredients: rice, zzqx')).toBe('INCOMPLETE')
-  expect(level('')).toBe('INCOMPLETE')
+  expect(level('')).toBe('UNREADABLE')
   expect(level('Ingredients: rice, water', { allergens: ['milk'] })).toBe('LOW')
   expect(level('Ingredients: water, INS 211, vitamin C')).toBe('MODERATE')
 })
