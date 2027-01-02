@@ -1,0 +1,7 @@
+[
+  {"id":"salad cream","extractedText":"INGREDIENTS: White Vinegar, Water, Soya Bean Oil, Sugar, Egg Yolk, Salt, Mustard","expectedIngredients":["vinegar","water","soy","sugar","egg","salt","mustard"],"expectedAllergens":["soy","egg","mustard"]},
+  {"id":"biscuit","extractedText":"Ingredients: Maida, Sugar, Palm Oil, Milk Solids, Salt. May contain peanuts.","expectedIngredients":["wheat","sugar","palm oil","milk","salt"],"expectedAllergens":["wheat","gluten","milk","peanut"]},
+  {"id":"word storage in list","extractedText":"Ingredients: sugar, storage stabiliser, milk","expectedIngredients":["sugar","milk"],"expectedAllergens":["milk"]},
+  {"id":"statement only","extractedText":"Nutrition Facts Calories 90. Contains: milk.","expectedIngredients":[],"expectedAllergens":["milk"]},
+  {"id":"OCR typo","extractedText":"Ingredients: rice, skimmed mlk powder","expectedIngredients":["rice","milk"],"expectedAllergens":["milk"]}
+]
