@@ -50,7 +50,7 @@ export function explain(report, profile, kb) {
   const checks = selected.map(([kind, value, name]) => {
     const hits = findings.filter(f => concerns(f, kind, value))
     const status = hits.some(f => f.certainty === 'confirmed') ? 'confirmed' : hits.length ? 'possible' : gaps ? 'not assessed' : 'none found'
-    return { name, status }
+    return { name, status, findings: hits }
   })
-  return { name, status, findings: hits }
+  return { ...report, findings, checks, coverage }
 }
