@@ -13,7 +13,7 @@ export async function imageToText(file, onProgress = () => {}) {
   })
   try {
     const { data } = await worker.recognize(file)
-    return data.text.trim()
+    return { text: data.text.trim(), confidence: Math.round(data.confidence) }
   } finally {
     await worker.terminate()
   }

@@ -25,8 +25,11 @@ export default function Scanner({ profile, onAssessment, initialText = '' }) {
     setProgress({ status: 'Loading OCR engine', progress: 0 }); setReport(null); setStatus('')
     try {
       const result = await imageToText(photo, setProgress)
-      setText(result)
-      setStatus(result ? 'Text extracted. Review and correct it before checking.' : 'No text found. Try a sharper crop or type the ingredients.')
+      const { text: found, confidence } = result
+      setText(found)
+      if (!found) setStatus('No text found. Try a sharper crop or type the ingredients.')
+      else if (confidence < 70) setStatus(`Hard to read (${confidence}% OCR confidence). Compare every word with the package, or retake the photo.`)
+      else setStatus('Text extracted. Review and correct it before checking.')
     } catch {
       setStatus('Photo reading failed. Try again or enter the ingredients manually.')
     } finally { setProgress(null) }

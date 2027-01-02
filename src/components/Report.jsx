@@ -19,6 +19,10 @@ export default function Report({ report, profile }) {
         <strong>{f.ingredient}</strong><p>{f.reason}</p><small>Source: {f.source.startsWith("https://") ? <a href={f.source} target="_blank" rel="noreferrer">Reference</a> : f.source}</small></article>)}
     </section>)}
     {!!report.unknown.length && <div className="unknown"><strong>Not recognised</strong><p>{report.unknown.join(', ')}</p><small>Review these ingredients manually.</small></div>}
+    {!!report.nutrition.values.length && <section className="unknown"><h3>Nutrition values read</h3>
+      <small>{report.nutrition.basis}. Compare these with the package.</small>
+      {report.nutrition.values.map(v => <p key={v.name}>{v.name}: <strong>{v.lessThan ? 'less than ' : ''}{v.amount} {v.unit}</strong></p>)}
+    </section>}
     {!!alternatives.length && <section className="unknown"><h3>Alternative ideas</h3><p>{alternatives.map(a => a.name).join(" · ")}</p><small>Check the label and cross-contact warnings for every product.</small></section>}
     {report.level !== 'UNREADABLE' && <><details><summary>Ingredient matching details</summary>
       {report.matches.map((m, i) => <p key={i}>{m.raw} → {m.names.join(', ') || 'Unrecognised'} ({m.method})</p>)}
