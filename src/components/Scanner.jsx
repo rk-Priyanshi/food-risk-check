@@ -34,8 +34,8 @@ export default function Scanner({ profile, onAssessment, initialText = '' }) {
   function check() {
     const result = analyze(text, profile)
     setReport(result)
-    onAssessment?.(text, result.level)
-    setStatus('Assessment complete.')
+    if (result.level !== 'UNREADABLE') onAssessment?.(text, result.level)
+    setStatus(result.level === 'UNREADABLE' ? 'Nothing was assessed.' : 'Assessment complete.')
   }
   function reset() { setText(''); setFile(null); setReport(null); setStatus('Scanner cleared.') }
   return <section className="scanner panel">
@@ -59,4 +59,3 @@ export default function Scanner({ profile, onAssessment, initialText = '' }) {
     {report && <Report report={report} profile={profile} />}
   </section>
 }
-

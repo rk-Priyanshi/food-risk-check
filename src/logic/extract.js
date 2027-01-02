@@ -1,5 +1,5 @@
 // Owner: A. Raw label text -> { ingredients, contains, mayContain }
-const END = String.raw`(?=nutrition(?:al)?\s*(?:info|facts|values?|:)|allergen|may contain|\bcontains\s*:|storage|store in|manufactured|marketed|best before|mfg|net (?:wt|weight|quantity)|fssai|$)`
+const END = String.raw`(?=nutrition(?:al)?\s*(?:info|facts|values?|:)|allergen|may contain|\bcontains\s*:|storage|store in|manufactured|marketed|best before|mfg|net (?:wt|weight|quantity)|serving size|servings per|amount per serving|distributed by|calories\s*\d|% daily|fssai|$)`
 const CLASSES = '(?:emulsifiers?|preservatives?|colou?rs?|stabili[sz]ers?|antioxidants?|acidity regulators?|raising agents?|thickeners?|flavou?r enhancers?|humectants?|sweeteners?|anticaking agents?)'
 
 function eNumbers(text) {
@@ -25,6 +25,18 @@ const LOOSE = new RegExp(String.raw`\bcontains\s+(${WORD}(?:\s*(?:,|and|or|&)\s*
 // "Manufactured in a facility that also processes peanuts" means the same as "may contain"
 const FACILITY = /(?:manufactured|made|produced|processed|packed) (?:in|on) (?:a |the )?(?:facility|plant|unit|factory|line|equipment)[^.]*?(?:processes|processing|handles|handling|uses|packs)\s*([^.]*)/g
 
+// Signs that the text is a nutrition table, not an ingredient list
+const NUTRITION = /nutrition (?:facts|information)|serving size|servings per|amount per serving|daily value|total (?:fat|carb)|\bcalories\b|\b(?:sodium|cholesterol|sugars?|protein|fat|fib(?:er|re))\s+(?:\d+(?:\.\d+)?|o)\s*m?g\b/
+const OCR_ING = '[il1|]ngred[il1|]ents?'
+
+// The text after the "Ingredients" heading. Without a heading, typed lists are accepted but nutrition text is not.
+function ingredientBody(text) {
+  const heading = text.match(new RegExp(String.raw`${OCR_ING}\s*[:;]`)) || text.match(/\b[il1|]ngred[il1|]ents\b\s*-?/)
+  if (!heading) return NUTRITION.test(text) ? '' : text
+  const rest = text.slice(heading.index + heading[0].length)
+  return rest.match(new RegExp(String.raw`^\s*(.*?)${END}`))[1]
+}
+
 export function parseLabel(raw) {
   let text = raw.toLowerCase().replace(/(\d),(?=\d{1,2}\s*%)/g, '$1.').replace(/\s+/g, ' ')
   text = eNumbers(text).replace(NEGATED, ' . ')
@@ -38,6 +50,6 @@ export function parseLabel(raw) {
   const contains = take(/(?:allergens?(?: (?:information|advice))?\s*:?\s*(?:contains)?|\bcontains\s*:|(?<=\. )contains\b)\s*:?\s*((?:(?!\bingredients?\b)[^.])*)/g)
   // OCR often loses punctuation: also note "contains milk" anywhere, without removing any text
   for (const m of text.matchAll(LOOSE)) contains.push(...split(m[1].replace(/\s*(?:\band\b|&)\s*/g, ', ')))
-  const body = text.match(new RegExp(String.raw`ingredients?\s*[:-]?\s*(.*?)${END}`))
-  return { ingredients: split(body ? body[1] : text), contains: [...new Set(contains)], mayContain: [...new Set([...facility, ...mayContain])] }
+  const ingredients = split(ingredientBody(text))
+  return { listFound: ingredients.length > 0, ingredients, contains: [...new Set(contains)], mayContain: [...new Set([...facility, ...mayContain])] }
 }

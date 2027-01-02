@@ -7,5 +7,8 @@ import { kb } from './kb.js'
 export function analyze(text, profile) {
   const p = parseLabel(text)
   const norm = items => items.map(i => normalize(i, kb.aliases))
-  return assess(norm(p.ingredients), norm(p.contains), norm(p.mayContain), profile, kb)
+  const report = assess(norm(p.ingredients), norm(p.contains), norm(p.mayContain), profile, kb)
+  // No list: never give a normal verdict. Allergen statements still warn.
+  if (!p.listFound && !report.findings.length) report.level = 'UNREADABLE'
+  return { ...report, listFound: p.listFound }
 }

@@ -31,7 +31,13 @@ export function normalize(raw, aliases) {
       rest = rest.replaceAll(` ${alias} `, ' | ')
     }
   }
-  if (found.length) return match([...new Set(found)], 'partial', 90)
+  if (found.length) {
+    // A few known words inside a long run of text means it was probably misread
+    const words = k.split(' ').length
+    const unread = rest.split(/[ |]+/).filter(Boolean).length
+    const unclear = words > 6 && unread > words / 2
+    return match([...new Set(found)], unclear ? 'unclear' : 'partial', unclear ? 50 : 90)
+  }
 
   if (k.length >= 5) {
     let best = null, score = FUZZY_CUTOFF

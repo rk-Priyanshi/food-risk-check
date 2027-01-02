@@ -20,7 +20,7 @@ export function assess(matches, declared, may, profile, kb) {
     if (!findings.some(f => f.category === category && f.ingredient === ingredient && f.reason === reason))
       findings.push({ category, level, ingredient, reason, source })
   }
-  const label = m => m.raw + (m.method === 'fuzzy' ? ' (approximate match, check the label)' : '')
+  const label = m => m.raw + (m.method === 'fuzzy' ? ' (approximate match, check the label)' : m.method === 'unclear' ? ' (unclear text, check the label)' : '')
   const wanted = a => profile.allergens.includes(a) || (['peanut', 'tree_nut'].includes(a) && profile.allergens.includes('nut'))
 
   for (const m of matches) for (const name of m.names) {
@@ -52,7 +52,7 @@ export function assess(matches, declared, may, profile, kb) {
     }
   }
 
-  const unknown = [...new Set([...matches, ...declared, ...may].filter(m => !m.names.length).map(m => m.raw))]
+  const unknown = [...new Set([...matches, ...declared, ...may].filter(m => !m.names.length || m.method === 'unclear').map(m => m.raw))]
   const score = Math.round(100 * Object.entries(WEIGHTS).reduce((sum, [c, w]) =>
     sum + w * Math.max(0, ...findings.filter(f => f.category === c).map(f => SEVERITY[f.level])), 0))
   let level = 'LOW'
